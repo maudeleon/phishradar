@@ -1,5 +1,5 @@
 {
-  "trained_at": "2026-12-06T15:27:19.689963",
+  "trained_at": "2026-12-07T18:49:35.168917",
   "phish_samples": 5000,
   "legit_samples": 46,
   "accuracy": 1.0,
@@ -17,19 +17,19 @@
     ]
   ],
   "feature_importance": {
-    "url_length": 0.2015,
-    "domain_length": 0.0307,
-    "path_length": 0.3317,
-    "subdomain_count": 0.0089,
-    "special_char_count": 0.0794,
-    "domain_entropy": 0.0768,
-    "url_entropy": 0.1004,
-    "digit_ratio": 0.1038,
-    "has_ip": 0.0544,
+    "url_length": 0.2207,
+    "domain_length": 0.0305,
+    "path_length": 0.3244,
+    "subdomain_count": 0.0094,
+    "special_char_count": 0.0858,
+    "domain_entropy": 0.1007,
+    "url_entropy": 0.1104,
+    "digit_ratio": 0.0697,
+    "has_ip": 0.0387,
     "has_at_symbol": 0.0,
     "has_double_slash": 0.0,
-    "suspicious_tld": 0.0003,
-    "brand_impersonation": 0.0034,
-    "suspicious_keyword_count": 0.0086
+    "suspicious_tld": 0.0008,
+    "brand_impersonation": 0.0019,
+    "suspicious_keyword_count": 0.007
   }
 }
